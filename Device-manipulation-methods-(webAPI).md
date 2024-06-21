@@ -171,8 +171,10 @@ For devices that are **multichannel**, f.r has 4 switches you need to add second
 
 ## isOnline
 
-Check if device is online. 
+This method will get actual online status from API.
 You can use **deviceId** or **device name** as an argument.
+It is recommended to use isOnline function before you use any other method. 
+
 
 ```php
 // Check if a device is online
