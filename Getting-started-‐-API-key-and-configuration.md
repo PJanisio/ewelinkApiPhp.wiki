@@ -6,7 +6,7 @@
     - **App Name**: (doesn`t matter which name you use)
     - **App Profile**: (short description)
     - **App Type**: OAuth2.0
-    - **Redirect URL**: put here link to your site when ewelinkapiphp class is stored
+    - **Redirect URL**: put here link to your site when ewelinkapiphp class is stored (like: _https://my-ewelink.org_)
 
 Than you have to wait several minutes until for application get approved.
 
