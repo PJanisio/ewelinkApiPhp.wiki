@@ -82,7 +82,7 @@ print_r($paramValue);
 echo '</pre>';
 ```
 
-###getDeviceParamLive
+### getDeviceParamLive
 
 This function willnot use stored data,but willdo the request to API to get most updated parameter of device.
 
@@ -109,7 +109,7 @@ print_r($liveParams);
 echo '</pre>';
 ```
 
-###setDeviceStatus
+### setDeviceStatus
 
 This function will change device state. You can use single or multiple parameters.
 
