@@ -15,6 +15,8 @@ When it`s approved you can login again and copy:
 * APPID
 * APP SECRET
 
+### Configuration
+
 When you have all data, fill them into **src/Constants.php**. Remmeber to choose your region (the same as in the ewelink app):
 
 ```php
