@@ -52,6 +52,6 @@ Aaaand you are done! :)
 - wrong region (must be the same as in your mobile app settings)
 
 
-If you are done, go to:
+### Next step:
 
 [Connecting to API](https://github.com/PJanisio/ewelinkApiPhp/wiki/Authorization-&-token-(log-in-to-API))
