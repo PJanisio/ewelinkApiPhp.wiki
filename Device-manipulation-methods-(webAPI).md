@@ -157,7 +157,7 @@ $params = [
 
 ```
 
-For devcices that are **multichannel**, f.r has 4 switches you need to add second argument:
+For devices that are **multichannel**, f.r has 4 switches you need to add second argument:
 
 ```php
             $params = [
