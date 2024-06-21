@@ -1,4 +1,4 @@
-### API keys and configuration
+## API keys and configuration
 
 - Go to [https://dev.ewelink.cc](https://dev.ewelink.cc) and login with your current login and password from ewelink mobile app
 
