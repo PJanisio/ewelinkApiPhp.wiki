@@ -123,7 +123,7 @@ echo '</pre>';
 
 ## getAllDeviceParamLive
 
-As above, but this time it will fetch all parameters forchosen device from API:
+As above, but this time it will fetch all parameters for chosen device from API:
 
 ```php
 // Get all live parameters of a device
