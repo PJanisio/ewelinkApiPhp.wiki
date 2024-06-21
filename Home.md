@@ -7,6 +7,6 @@ You dont need to be advance at any level in programming to use it :)
 Okay, lets go.
 
 
-Scope:
+## Scope:
 
 * [Getting started](https://github.com/PJanisio/ewelinkApiPhp/wiki/Getting-started-%E2%80%90-API-key-and-configuration)
