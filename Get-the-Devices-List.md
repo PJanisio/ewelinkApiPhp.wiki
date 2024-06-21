@@ -97,6 +97,8 @@ $token = new Token($httpClient);
 
 ```
 
+### Next step:
+
 With list of devices and their deviceId you can directly go to the next step:
 
 [Device Manipulation](https://github.com/PJanisio/ewelinkApiPhp/wiki/Device-manipulation-methods-(webAPI))
