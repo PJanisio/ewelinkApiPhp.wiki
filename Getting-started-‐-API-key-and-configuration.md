@@ -46,4 +46,10 @@ When you have all data, fill them into **src/Constants.php**. Remmeber to choose
 Aaaand you are done! :)
 
 
+### Common mistakes:
+
+- wrong redirect URL (not the same as in dev.ewelink.cc or not accesible from web)
+- wrong region (must be the same as in your mobile app settings)
+
+
 
