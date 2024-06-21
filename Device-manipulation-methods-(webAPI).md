@@ -1,4 +1,4 @@
-## Device manipulation methods (in work)
+# Device manipulation methods (in work)
 
 Below you can find examples of utilizing this class.
 
@@ -29,7 +29,7 @@ $token = new Token($httpClient);
 
 
 
-### getDevicesList
+## getDevicesList
 
 List of devices with their devices Ids and few information about switch status, product name, etc:
 
@@ -42,7 +42,7 @@ echo '</pre>';
 ```
 
 
-### fetchDevicesData
+## fetchDevicesData
 
 This function asks API to reload all data for all devices and overwrite **devices.json**
 
@@ -54,7 +54,7 @@ print_r($devicesData);
 echo '</pre>';
 ```
 
-### getDevicesData
+## getDevicesData
 
 This function will load current device data that have been stored with last fetch:
 
@@ -66,7 +66,7 @@ print_r($devicesData);
 echo '</pre>';
 ```
 
-### getDeviceById
+## getDeviceById
 
 Get all information about the device that is stored by using deviceId
 
@@ -79,7 +79,7 @@ print_r($deviceData);
 echo '</pre>';
 ```
 
-### isMultiChannel
+## isMultiChannel
 
 Get information if device has multiple switches (so it is multichannel). This information you will also get by running getDevicesList
 
@@ -91,7 +91,7 @@ echo $isMultiChannel ? 'Yes' : 'No';
 
 ```
 
-### searchDeviceParam
+## searchDeviceParam
 
 That is function which will search deeply in the device data structure to find information you want as a $searchKey.
 
@@ -107,7 +107,7 @@ print_r($paramValue);
 echo '</pre>';
 ```
 
-### getDeviceParamLive
+## getDeviceParamLive
 
 This function willnot use stored data,but willdo the request to API to get most updated parameter of device.
 
@@ -121,7 +121,7 @@ print_r($liveParam);
 echo '</pre>';
 ```
 
-### getAllDeviceParamLive
+## getAllDeviceParamLive
 
 As above, but this time it will fetch all parameters forchosen device from API:
 
@@ -134,7 +134,7 @@ print_r($liveParams);
 echo '</pre>';
 ```
 
-### setDeviceStatus
+## setDeviceStatus
 
 This function will change device state. You can use single or multiple parameters.
 
@@ -169,7 +169,7 @@ For devices that are **multichannel**, f.r has 4 switches you need to add second
 
 ```
 
-### isOnline
+## isOnline
 
 Check if device is online:
 
