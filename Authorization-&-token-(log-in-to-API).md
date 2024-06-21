@@ -56,4 +56,6 @@ Token expiry time: 2024-07-21 19:04:05
 
 If you encounter any errors and you can not resolve them yourself - place an [Issue](https://github.com/PJanisio/ewelinkApiPhp/issues).
 
-Next step: [Getting devices and deviceId](https://github.com/PJanisio/ewelinkApiPhp/wiki/Get-the-Devices-List)
+### Next step:
+
+ [Getting devices and deviceId](https://github.com/PJanisio/ewelinkApiPhp/wiki/Get-the-Devices-List)
