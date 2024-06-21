@@ -12,3 +12,4 @@ Okay, lets go.
 1. [Getting started](https://github.com/PJanisio/ewelinkApiPhp/wiki/Getting-started-%E2%80%90-API-key-and-configuration)
 2. [Authorization - Connecting to API](https://github.com/PJanisio/ewelinkApiPhp/wiki/Authorization-&-token-(log-in-to-API))
 3. [Get devices and deviceId](https://github.com/PJanisio/ewelinkApiPhp/wiki/Get-the-Devices-List)
+4. [Device manipulations (webAPI)](https://github.com/PJanisio/ewelinkApiPhp/wiki/Device-manipulation-methods-(webAPI))
