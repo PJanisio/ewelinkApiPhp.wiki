@@ -146,7 +146,7 @@ $statusUpdateResult = $devices->setDeviceStatus($deviceId, $params);
 echo $statusUpdateResult;
 ```
 
-For multiple params you should change $params variable to an array of array as below:
+to change multiple parameters at once you need to use $params as array of array:
 
 ```php
 $params = [
@@ -154,6 +154,18 @@ $params = [
             ['colorG' => 153],
             ['colorB' => 0]
           ];
+
+```
+
+For devcices that are **multichannel**, f.r has 4 switches you need to add second argument:
+
+```php
+            $params = [
+               ['switch' => 'off', 'outlet' => 0],
+               ['switch' => 'off', 'outlet' => 1],
+               ['switch' => 'off', 'outlet' => 2],
+               ['switch' => 'off', 'outlet' => 3]
+            ];
 
 ```
 
