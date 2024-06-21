@@ -1,8 +1,33 @@
 ## Device manipulation methods (in work)
 
-Below you can find examples of utilizing this class. Remmeber that you need to have all classes initialized and valid token. 
+Below you can find examples of utilizing this class.
 
-[See previous step](https://github.com/PJanisio/ewelinkApiPhp/wiki/Get-the-Devices-List) to be sure that you run your code after you are authorized.
+Example sof each methods needs to be inserted after you initialize all classes:
+
+```php
+<?php
+require_once __DIR__ . '/autoloader.php';
+
+$httpClient = new HttpClient();
+$token = new Token($httpClient);
+
+    if ($token->checkAndRefreshToken()) {
+        $devices = new Devices($httpClient);
+        
+    /*
+    Initialize examples here
+    */
+
+
+    } else {
+        $loginUrl = $httpClient->getLoginUrl();
+        echo '<a href="' . htmlspecialchars($loginUrl) . '">Authorize ewelinkApiPhp</a>';
+    }    
+    ?>
+
+```
+
+
 
 ### getDevicesList
 
