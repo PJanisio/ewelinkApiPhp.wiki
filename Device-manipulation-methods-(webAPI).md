@@ -172,7 +172,7 @@ For devices that are **multichannel**, f.r has 4 switches you need to add second
 ## isOnline
 
 Check if device is online. 
-You can use **deviceId **or **device name** as an argument.
+You can use **deviceId** or **device name** as an argument.
 
 ```php
 // Check if a device is online
