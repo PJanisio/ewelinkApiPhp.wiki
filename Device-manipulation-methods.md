@@ -2,7 +2,7 @@
 
 Below you can find examples of utilizing this class. Remmeber that you need to have all classes initialized and valid token. 
 
-See previious
+[See previous step](https://github.com/PJanisio/ewelinkApiPhp/wiki/Get-the-Devices-List) to be sure that you run your code after you are authorized.
 
 ### getDevicesList
 
