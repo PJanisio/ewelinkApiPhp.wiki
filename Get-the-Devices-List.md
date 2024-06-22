@@ -2,9 +2,9 @@
 
 Next step after authorization is to get the list of devices connected to your account.
 
-And most important - to know the **deviceId **of each device - this unique number will be used in almost all methods.
+And most important - to know the **deviceId** of each device - this unique number will be used in almost all methods.
 
-To do it, we need to initialize the **Devices **class and run function **getDevicesList()**
+To do it, we need to initialize the **Devices** class and run function **getDevicesList()**
 
 ### Example 
 
