@@ -2,7 +2,7 @@
 
 Here you can find my thoughts about the class and possibilities to enhance in the future.
 
-Additionally there will be some doubts that [docu](https://coolkit-technologies.github.io/eWeLink-API/#/en/PlatformOverview) doesnt tell off and mayeb you can verify this :)
+Additionally there will be some doubts that [docu](https://coolkit-technologies.github.io/eWeLink-API/#/en/PlatformOverview) doesnt tells off and maybe you can verify this :)
 
 ## Project statements
 
