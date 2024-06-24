@@ -39,7 +39,7 @@ Index.php works as a gateway to API and also as a debug for all available method
 
 Due to fact, that some users can use ajax and parallel processes as async function in node.js I have implemented few functions that can be removed by default:
 
-Here are the relevant functions from the WebSocketClient class that use these potentially restricted functions:
+Here are the relevant functions from the **WebSocketClient** class that use these potentially restricted functions:
 
 ### posix_kill
 
