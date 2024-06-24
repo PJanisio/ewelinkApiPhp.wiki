@@ -12,6 +12,12 @@ In case of **POWR2** - those parameters doesnt update until you open the app, or
 
 That is why, those functions have been implemented.
 
+## Requirements
+
+- enabled **posix_kill**
+- enabled **pcntl_fork**
+
+
 ## Examples
 
 Here are examples of how to use websocket methods. In general the usage is all same as in http gateway.
