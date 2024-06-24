@@ -7,7 +7,7 @@ Additionally there will be some doubts that [docu](https://coolkit-technologies.
 ## Project statements
 
 - main branch when commited used to be operative (Till now I made it :))
-- enable DEBUG = 1; in Constants to log every get and postRequest with output and parameters to **debug.log**
+- enable DEBUG = 1; in Constants to log every API requests with output and parameters to **debug.log**
 - branch **websockets** will be not maintened anymore
 - index.php is a quasi-test file which helps me to check all methods and it is also a great example
 
