@@ -1,4 +1,4 @@
-# Device manipulation methods (in work)
+# Device manipulation methods
 
 Below you can find examples of utilizing class.
 
@@ -109,7 +109,7 @@ echo '</pre>';
 
 ## getDeviceParamLive
 
-This function willnot use stored data,but willdo the request to API to get most updated parameter of device.
+This function will not use stored data, but will do the request to API to get most updated parameter of device.
 
 ```php
 / Get live parameters of a device
@@ -157,7 +157,7 @@ $params = [
 
 ```
 
-For devices that are **multichannel**, f.r has 4 switches you need to add second argument:
+For devices that are **multichannel**, f.e has 4 switches you need to add second argument:
 
 ```php
             $params = [
@@ -182,3 +182,4 @@ $isOnline = $devices->isOnline($identifier);
 echo $isOnline ? 'Online' : 'Offline';
 ```
 
+Check also: [Websocket methods](https://github.com/PJanisio/ewelinkApiPhp/wiki/Device-manipulation-methods-(websockets))
