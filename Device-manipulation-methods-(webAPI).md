@@ -1,6 +1,8 @@
 # Device manipulation methods (in work)
 
-Below you can find examples of utilizing this class.
+Below you can find examples of utilizing class.
+
+* **Hint:** You can use **deviceId** or **device name** as an argument when accessing single device.
 
 Example sof each methods needs to be inserted after you initialize all classes:
 
@@ -26,8 +28,6 @@ $token = new Token($httpClient);
     ?>
 
 ```
-
-
 
 ## getDevicesList
 
@@ -172,7 +172,6 @@ For devices that are **multichannel**, f.r has 4 switches you need to add second
 ## isOnline
 
 This method will get actual online status from API.
-You can use **deviceId** or **device name** as an argument.
 It is recommended to use isOnline function before you use any other method. 
 
 
