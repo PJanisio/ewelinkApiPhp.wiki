@@ -12,7 +12,7 @@ In case of **POWR2** - those parameters doesnt update until you open the app, or
 
 That is why, those functions have been implemented.
 
-**Hint: ** To be sure that power parameters will change, you can update **current** parameter to any float value like: **0.50**. Once updated - device will check difference and update the others.
+**Hint:** To be sure that power parameters will change, you can update **current** parameter to any float value like: **0.50**. Once updated - device will check difference and update the others.
 
 ## Requirements
 
