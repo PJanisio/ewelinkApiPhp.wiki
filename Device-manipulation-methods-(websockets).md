@@ -1,6 +1,6 @@
 # Websocket introduction
 
-_As documentation states:_ websocket is more robust to update the device parameters. From experience I had with the devices I own, it is not completely true. All devices updates without any issues with just http gateway BUT :)
+_As documentation states:_ websocket is more robust to update the device parameters. From experience I had with the devices I own, it is not completely true. All devices updates without any issues with just http gateway and websocket solution is 10x slower.
 
 There is an issue with **POWR2 **device in my case and maybe it is related with other devices that meters the energy consumption and reports:
 
