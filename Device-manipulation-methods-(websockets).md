@@ -14,6 +14,11 @@ That is why, those functions have been implemented.
 
 **Hint:** To be sure that power parameters will change, you can update **current** parameter to any float value like: **0.50**. Once updated - device will check difference and update the others.
 
+See example using [Device Monitoring App](https://github.com/PJanisio/ewelinkapiphp-device-monitoring)
+
+![current_change](https://github.com/PJanisio/ewelinkApiPhp/assets/9625885/4a5c8a0a-b750-4ee1-911c-d79fb8580c46)
+
+
 ## Requirements
 
 - enabled **posix_kill**
