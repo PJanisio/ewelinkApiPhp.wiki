@@ -12,4 +12,5 @@ Okay, lets go.
 3. [Get devices and deviceId](https://github.com/PJanisio/ewelinkApiPhp/wiki/Get-the-Devices-List)
 4. [Device manipulations (webAPI)](https://github.com/PJanisio/ewelinkApiPhp/wiki/Device-manipulation-methods-(webAPI))
 5. [Device manipulations (websockets)](https://github.com/PJanisio/ewelinkApiPhp/wiki/Device-manipulation-methods-(websockets))
-6. [Developers (tech stuff)](https://github.com/PJanisio/ewelinkApiPhp/wiki/Developers)
+6. [Device Monitoring app](https://github.com/PJanisio/ewelinkApiPhp/wiki/Device-Monitoring)
+7. [Developers (tech stuff)](https://github.com/PJanisio/ewelinkApiPhp/wiki/Developers)
