@@ -6,7 +6,7 @@ _As documentation states:_ websocket is more robust to update the device paramet
 
 For example:
 
-There is an issue with **POWR2** device and could be it is related with other devices that meters the energy consumption and reports:
+There is an issue with **Sonoff POWR2** device and could be it is related with other devices that meters the energy consumption and reports:
 
 - current
 - voltage
@@ -16,7 +16,6 @@ In case of **POWR2** - those parameters doesnt update until you open the app, or
 
 That is why, those methods have been implemented.
 
-
 ## Requirements
 
 - enabled **posix_kill**
@@ -24,11 +23,11 @@ That is why, those methods have been implemented.
 
 ## Examples
 
-Here are examples of how to use websocket methods. In general the usage is all same as in http gateway.
+Here are examples of how to use websocket methods.
 
 ## Example: Force Get Data
 
-Get data from device:
+Time consuming method (~10s). It checks whenever device has electricity parameters. Wakes up device by sending update of one of electricity params. And afeterwads it send requests to get given parameters.
 
 ```php
 // Identifier can be device ID or device name
@@ -42,6 +41,8 @@ Get data from device:
 ```
 
 ## Example: Force Update Device
+
+This method will be probably depracated in the future.
 
 ```php
 // Identifier can be device ID or device name
