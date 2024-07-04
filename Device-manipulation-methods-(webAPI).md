@@ -168,6 +168,13 @@ For devices that are **multichannel**, f.e has 4 switches you need to add second
             ];
 
 ```
+**Hint:** You can use additional third argument. The flag to determine the return type (1 for detailed report - string type, 0 for boolean).
+By default it is set to 1 and returns human readable status like: **Device: X parameter Y has been updated to Z.**
+
+```php
+$devices->setDeviceStatus($deviceId, $params, 0)
+```
+
 
 ## isOnline
 
