@@ -1,8 +1,12 @@
 # Websocket introduction
 
-_As documentation states:_ websocket is more robust to update the device parameters. From experience I had with the devices I own, it is not completely true. All devices updates without any issues with just http gateway and websocket solution is 10x slower.
 
-There is an issue with **POWR2 **device in my case and maybe it is related with other devices that meters the energy consumption and reports:
+
+_As documentation states:_ websocket is more robust to update the device parameters. From experience I had with the devices I own, it is not completely true. All devices updates without any issues with just http gateway and websocket solution is 10x slower. **But websocket method has its benefits**. It is able to wake up the device and refresh parameters.
+
+For example:
+
+There is an issue with **POWR2** device and could be it is related with other devices that meters the energy consumption and reports:
 
 - current
 - voltage
@@ -10,20 +14,13 @@ There is an issue with **POWR2 **device in my case and maybe it is related with 
 
 In case of **POWR2** - those parameters doesnt update until you open the app, or use **websocket methods** to get those parameters. 
 
-That is why, those functions have been implemented.
-
-**Hint:** To be sure that power parameters will change, you can update **current** OR **power** OR **voltage** parameter to any float value like: **0.50**. Once updated - device will check difference and update the others.
-
-See example using [Device Monitoring App](https://github.com/PJanisio/ewelinkapiphp-device-monitoring)
-
-![current_change](https://github.com/PJanisio/ewelinkApiPhp/assets/9625885/4a5c8a0a-b750-4ee1-911c-d79fb8580c46)
+That is why, those methods have been implemented.
 
 
 ## Requirements
 
 - enabled **posix_kill**
 - enabled **pcntl_fork**
-
 
 ## Examples
 
