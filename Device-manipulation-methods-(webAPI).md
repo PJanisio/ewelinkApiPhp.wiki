@@ -56,7 +56,7 @@ echo '</pre>';
 
 ## getDevicesData
 
-This function will load current device data that have been stored with last fetch:
+This function will load current device parameters that have been stored with last fetch:
 
 ```php
 // Get loaded devices data
@@ -123,7 +123,7 @@ echo '</pre>';
 
 ## getAllDeviceParamLive
 
-As above, but this time it will fetch all parameters for chosen device from API:
+As above, but this time it will fetch **all** parameters for chosen device from API:
 
 ```php
 // Get all live parameters of a device
