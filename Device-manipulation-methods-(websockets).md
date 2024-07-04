@@ -27,13 +27,15 @@ Featch parameter from device using websocket.
 When $params will be empty, it will fetch all device parameters.
 
 ```php
-// Identifier can be device ID or device name
-    $identifier = 'YourDeviceNameOrID';
-    $params = ['power', 'voltage', 'current']; // Parameters to query
-    $data = $devices->getDataWebSocket($identifier, $params);
+
+    $wsClient = $devs->initializeWebSocketConnection($devId);
+    $wsParams = 'power';
+    $wsData = $devs->getDataWebSocket($devId, $wsParams);
+    echo '<h1>WebSocket Data for ' . $devId . '</h1>';
+    echo '<pre>' . print_r($wsData, true) . '</pre>';
 
     echo "<pre>";
-    print_r($data);
+    print_r($wsData);
     echo "</pre>";
 ```
 
