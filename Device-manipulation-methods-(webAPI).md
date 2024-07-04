@@ -2,7 +2,7 @@
 
 Below you can find examples of utilizing class.
 
-* **Hint:** You can use **deviceId** or **device name** as an argument when accessing single device.
+* **Hint:** You can use **deviceId** or **device name** which you specyfied f.e: **Switch Kitchen** as an argument when accessing single device.
 
 Example sof each methods needs to be inserted after you initialize all classes:
 
