@@ -28,15 +28,20 @@ When $params will be empty, it will fetch all device parameters.
 
 ```php
 
-    $wsClient = $devs->initializeWebSocketConnection($devId);
-    $wsParams = 'power';
-    $wsData = $devs->getDataWebSocket($devId, $wsParams);
-    echo '<h1>WebSocket Data for ' . $devId . '</h1>';
-    echo '<pre>' . print_r($wsData, true) . '</pre>';
+// Identifier can be device ID or device name
+$identifier = 'YourDeviceNameOrID';
+$params = ['power', 'voltage']; // Parameters to query
 
-    echo "<pre>";
-    print_r($wsData);
-    echo "</pre>";
+// Initialize WebSocket connection
+$wsClient = $devices->initializeWebSocketConnection($identifier);
+
+// Get data using WebSocket
+$data = $devices->getDataWebSocket($identifier, $params);
+
+echo "<pre>";
+print_r($data);
+echo "</pre>";
+
 ```
 
 
@@ -46,16 +51,19 @@ Set parameters of the device using websocket.
 
 ```php
 // Identifier can be device ID or device name
-    $identifier = 'YourDeviceNameOrID';
-    $params = [
-        'switch' => 'on',  // Update parameters
-        'brightness' => 100
-    ];
-    $response = $devices->setDataWebSocket($identifier, $params);
+$identifier = 'YourDeviceNameOrID';
+$params = ['switch' => 'on']; // Parameters to set
 
-    echo "<pre>";
-    print_r($response);
-    echo "</pre>";
+// Initialize WebSocket connection
+$wsClient = $devices->initializeWebSocketConnection($identifier);
+
+// Set data using WebSocket
+$response = $devices->setDataWebSocket($identifier, $params);
+
+echo "<pre>";
+print_r($response);
+echo "</pre>";
+
 ```
 
 ## Example: Force Get Data
