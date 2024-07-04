@@ -21,9 +21,40 @@ That is why, those methods have been implemented.
 - enabled **posix_kill**
 - enabled **pcntl_fork**
 
-## Examples
+## Example: Websocket Get Data
 
-Here are examples of how to use websocket methods.
+Featch parameter from device using websocket.
+When $params will be empty, it will fetch all device parameters.
+
+```php
+// Identifier can be device ID or device name
+    $identifier = 'YourDeviceNameOrID';
+    $params = ['power', 'voltage', 'current']; // Parameters to query
+    $data = $devices->getDataWebSocket($identifier, $params);
+
+    echo "<pre>";
+    print_r($data);
+    echo "</pre>";
+```
+
+
+## Example: Websocket Set Data
+
+Set parameters of the device using websocket.
+
+```php
+// Identifier can be device ID or device name
+    $identifier = 'YourDeviceNameOrID';
+    $params = [
+        'switch' => 'on',  // Update parameters
+        'brightness' => 100
+    ];
+    $response = $devices->setDataWebSocket($identifier, $params);
+
+    echo "<pre>";
+    print_r($response);
+    echo "</pre>";
+```
 
 ## Example: Force Get Data
 
@@ -42,7 +73,7 @@ Time consuming method (~10s). It checks whenever device has electricity paramete
 
 ## Example: Force Update Device
 
-This method will be probably depracated in the future.
+This method will be depracated in the future - currently it does the same as setDataWebsocket but you can define sleep time in seconds after the device update.
 
 ```php
 // Identifier can be device ID or device name
