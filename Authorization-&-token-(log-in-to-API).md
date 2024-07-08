@@ -2,7 +2,7 @@
 
 This class is using **gateway** method to authorize. It is a common way to log in to APIs -> get confirmation (as a token) and than you can use methods and function to operate the devices. That is why API needs your **REDIRECT_URL**.
 
-In our case, if you copy and paste directly from github - the gateway is **index.php**. But our index.phpo has almost all methods written there, so lets put an example of gateway only:
+In our case, if you copy and paste directly from github - the gateway is **index.php**. But our index.php has almost all methods written there, so lets put an example of gateway only:
 
 ```php
 
