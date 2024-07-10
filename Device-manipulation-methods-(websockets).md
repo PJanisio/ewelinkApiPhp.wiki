@@ -66,65 +66,22 @@ echo "</pre>";
 
 ```
 
-## Example: Force Get Data
+## Example: Force Wake Up
 
-Time consuming method (~10s). It checks whenever device has electricity parameters. Wakes up device by sending update of one of electricity params. And afeterwads it send requests to get given parameters.
+That is special function that replaced: **forceGetData** and **forceUpdateData**.
 
-```php
-// Identifier can be device ID or device name
-    $identifier = 'YourDeviceNameOrID';
-    $params = ['power', 'voltage']; // Parameters to query
-    $data = $devices->forceGetData($identifier, $params);
+As many devices needs a special trigger to refresh their parameters (like energy, temp etc) this function can be used just in front fetching current parameters.
 
-    echo "<pre>";
-    print_r($data);
-    echo "</pre>";
-```
-
-## Example: Force Update Device
-
-This method will be depracated in the future - currently it does the same as setDataWebsocket but you can define sleep time in seconds after the device update.
+Returns TRUE when successfull and FALSE when failed.
 
 ```php
-// Identifier can be device ID or device name
-    $identifier = 'YourDeviceNameOrID';
-    $params = [
-        'switch' => 'on',  // Update parameters
-        'brightness' => 100
-    ];
-    $sleepSec = 3; // Wait time before verifying the update
-    $response = $devices->forceUpdateDevice($identifier, $params, $sleepSec);
+            $forceWakeUpRes = $devs->forceWakeUp($devIdent);
 
-    echo "<pre>";
-    print_r($response);
-    echo "</pre>";
+            if ($forceWakeUpRes) {
+                $allLiveParams = $devs->getAllDeviceParamLive($devIdent);
+                echo '<h1>Get All Device Parameters Live After Force Wake Up</h1>';
+                echo '<pre>' . print_r($allLiveParams, true) . '</pre>';
+            }
+
 ```
 
-Of course you have to be sure, you put those examples after you called all classes.
-So the full example will look like this:
-
-## Full example of Force Get Data
-
-```php
-<?php
-
-require_once __DIR__ . '/autoloader.php';
-
-// Initialize HTTP client
-$httpClient = new HttpClient();
-$devices = new Devices($httpClient);
-
-try {
-    // Identifier can be device ID or device name
-    $identifier = 'YourDeviceNameOrID';
-    $params = ['power', 'voltage']; // Parameters to query
-    $data = $devices->forceGetData($identifier, $params);
-
-    echo "<pre>";
-    print_r($data);
-    echo "</pre>";
-} catch (Exception $e) {
-    echo 'Error: ' . $e->getMessage();
-}
-?>
-```
