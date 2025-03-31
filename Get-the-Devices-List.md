@@ -10,7 +10,7 @@ To do it, we need to initialize the **Devices** class and run function **getDevi
 
 ```php
 
-$devices = new Devices($httpClient);
+$devices = $http->getDevices();
 $devicesList = $devices->getDevicesList();
 echo '<pre>';
 print_r($devicesList);
