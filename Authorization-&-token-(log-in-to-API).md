@@ -10,9 +10,11 @@ In our case, if you copy and paste directly from github - the gateway is **index
 //load all classes
 require_once __DIR__ . '/autoloader.php';
 
-//initialize core classes
-$httpClient = new HttpClient();
-$token = new Token($httpClient);
+//Class init
+$http = new HttpClient();
+
+//Get token
+$token = $http->getToken();
 
     if ($token->checkAndRefreshToken()) {
         echo 'I`m authorized successfully';
