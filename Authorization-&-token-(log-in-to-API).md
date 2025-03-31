@@ -21,7 +21,7 @@ $token = $http->getToken();
     } else {
 
         //if we have no token, or we are not authorized paste link to authorization
-        $loginUrl = $httpClient->getLoginUrl();
+        $loginUrl = $http->getLoginUrl();
         echo '<a href="' . htmlspecialchars($loginUrl) . '">Authorize ewelinkApiPhp</a>';
     }    
     ?>
