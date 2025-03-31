@@ -10,11 +10,13 @@ Example sof each methods needs to be inserted after you initialize all classes:
 <?php
 require_once __DIR__ . '/autoloader.php';
 
-$httpClient = new HttpClient();
-$token = new Token($httpClient);
+//Class init
+$http = new HttpClient();
+//Get token
+$token = $http->getToken();
 
     if ($token->checkAndRefreshToken()) {
-        $devices = new Devices($httpClient);
+        $devices = $http->getDevices();
         
     /*
     Initialize examples here
@@ -22,7 +24,7 @@ $token = new Token($httpClient);
 
 
     } else {
-        $loginUrl = $httpClient->getLoginUrl();
+        $loginUrl = $http->getLoginUrl();
         echo '<a href="' . htmlspecialchars($loginUrl) . '">Authorize ewelinkApiPhp</a>';
     }    
     ?>
