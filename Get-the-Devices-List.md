@@ -79,11 +79,12 @@ require_once __DIR__ . '/autoloader.php';
 
 //initialize core classes
 $httpClient = new HttpClient();
-$token = new Token($httpClient);
+$token = $http->getToken();
 
     if ($token->checkAndRefreshToken()) {
-        $devices = new Devices($httpClient);
-        $devicesList = $devices->getDevicesList();
+        $devices = $http->getDevices();
+        $devicesList= $devs->getDevicesList();
+
         echo '<pre>';
         print_r($devicesList);
         echo '</pre>';
