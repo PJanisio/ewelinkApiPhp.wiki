@@ -16,13 +16,6 @@ In case of **POWR2** - those parameters doesnt update until you open the app, or
 
 That is why, those methods have been implemented.
 
-## Required php functions enabled
-
-_(some php instances can have those disabled by default)_
-
-- enabled **posix_kill**
-- enabled **pcntl_fork**
-
 ## Example: Websocket Get Data
 
 Featch parameter from device using websocket.
