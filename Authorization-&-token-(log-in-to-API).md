@@ -2,31 +2,7 @@
 
 This class is using **gateway** method to authorize. It is a common way to log in to APIs -> get confirmation (as a token) and than you can use methods and function to operate the devices. That is why API needs your **REDIRECT_URL**.
 
-In our case, if you copy and paste directly from github - the gateway is **index.php**. But our index.php has almost all methods written there, so lets put an example of gateway only:
-
-```php
-
-<?php
-//load all classes
-require_once __DIR__ . '/autoloader.php';
-
-//Class init
-$http = new HttpClient();
-
-//Get token
-$token = $http->getToken();
-
-    if ($token->checkAndRefreshToken()) {
-        echo 'I`m authorized successfully';
-    } else {
-
-        //if we have no token, or we are not authorized paste link to authorization
-        $loginUrl = $http->getLoginUrl();
-        echo '<a href="' . htmlspecialchars($loginUrl) . '">Authorize ewelinkApiPhp</a>';
-    }    
-    ?>
-
-```
+In our case, if you copy and paste directly from github - the gateway is **gateway.php**. 
 
 If you configuration data in **Constants.php** is right, you should see only link to log in to ewelink API:
 
