@@ -4,32 +4,6 @@ Below you can find examples of utilizing class.
 
 * **Hint:** You can use **deviceId** or **device name** which you specyfied f.e: **Switch Kitchen** as an argument when accessing single device.
 
-Example sof each methods needs to be inserted after you initialize all classes:
-
-```php
-<?php
-require_once __DIR__ . '/autoloader.php';
-
-//Class init
-$http = new HttpClient();
-//Get token
-$token = $http->getToken();
-
-    if ($token->checkAndRefreshToken()) {
-        $devices = $http->getDevices();
-        
-    /*
-    Initialize examples here
-    */
-
-
-    } else {
-        $loginUrl = $http->getLoginUrl();
-        echo '<a href="' . htmlspecialchars($loginUrl) . '">Authorize ewelinkApiPhp</a>';
-    }    
-    ?>
-
-```
 
 ## getDevicesList
 
