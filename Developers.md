@@ -24,13 +24,11 @@ ewelinkApiPhp/
 │   └── Utils.php
 │   └── WebSocketsClient.php
 │
-├── autoloader.php
-└── index.php
+├── composer.json
+└── gateway.php
 ```
 
 All classes are located in src directory.
-
-Index.php works as a gateway to API and also as a debug for all available methods.
 
 .json files outputs will be saved by default in project_root. You can define directory in Constants.php
 
