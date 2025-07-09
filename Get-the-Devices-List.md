@@ -70,34 +70,6 @@ With initializing devices class - **devices.json** will be stored in your projec
 
 ```
 
-### Full Example
-
-```php
-<?php
-//load all classes
-require_once __DIR__ . '/autoloader.php';
-
-//initialize core classes
-$httpClient = new HttpClient();
-$token = $http->getToken();
-
-    if ($token->checkAndRefreshToken()) {
-        $devices = $http->getDevices();
-        $devicesList= $devs->getDevicesList();
-
-        echo '<pre>';
-        print_r($devicesList);
-        echo '</pre>';
-    } else {
-
-        //if we have no token, or we are not authorized paste link to authorization
-        $loginUrl = $httpClient->getLoginUrl();
-        echo '<a href="' . htmlspecialchars($loginUrl) . '">Authorize ewelinkApiPhp</a>';
-    }    
-    ?>
-
-```
-
 ### Next step:
 
 With list of devices and their deviceId you can directly go to the next step:
