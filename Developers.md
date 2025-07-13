@@ -45,5 +45,14 @@ All classes are located in src directory.
 
 .json files outputs will be saved by default in project_root. You can define directory in Constants.php
 
+## CI test
 
+Still searching for more functional tests.
+Currently we tests gateways of ewelink API, compatibility with php versions and composer installation test with code style therefore before drafting a PR or making a commit to repo do:
+
+```
+composer install        # install dependencies first if you already done it, omit
+composer cs             # run sniffer, warnings allowed
+composer cs-fix         # auto-fix (phpcbf)
+```
 
