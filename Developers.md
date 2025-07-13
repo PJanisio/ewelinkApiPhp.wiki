@@ -14,18 +14,32 @@ Additionally there will be some doubts that [docu](https://coolkit-technologies.
 
 ``` rust
 ewelinkApiPhp/
+├── .github/
+│   └── workflows/
+│       └── ci.yml                    # GitHub Actions – PHPUnit | PHPStan | PHPCS
 │
-├── src/
+├── src/                              # Production code (PSR-4)
 │   ├── Constants.php
 │   ├── Devices.php
 │   ├── Home.php
 │   ├── HttpClient.php
 │   ├── Token.php
-│   └── Utils.php
-│   └── WebSocketsClient.php
+│   ├── Utils.php
+│   └── WebSocketClient.php
 │
+├── tests/                            # Test-suite & static-analysis configs
+│   ├── config/
+│   │   ├── phpunit.xml.dist          # PHPUnit config (uses ConstantsTest.php)
+│   │   └── phpstan.neon.dist         # PHPStan config
+│   │
+│   ├── ConstantsTest.php             # Stubbed Constants for test runs
+│   ├── HttpClientGatewayTest.php     # REST gateway reachability tests
+│   └── WebSocketResolveTest.php      # WebSocket URL-builder test
+│
+├── .gitignore
 ├── composer.json
-└── gateway.php
+├── README.md
+└── LICENSE
 ```
 
 All classes are located in src directory.
