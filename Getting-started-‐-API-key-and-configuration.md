@@ -6,7 +6,7 @@
     - **App Name**: (doesn`t matter which name you use)
     - **App Profile**: (short description)
     - **App Type**: OAuth2.0
-    - **Redirect URL**: put here link to your site when ewelinkapiphp **gateway.php** is located (like: _https://my-ewelink.org/gateway.php_)
+    - **Redirect URL**: put here link to your site when ewelinkapiphp **gateway.php** is located (like: _https://my_domain.org/gateway.php_)
 
 Than you have to wait several minutes until for application get approved.
 
