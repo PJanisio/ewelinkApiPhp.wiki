@@ -45,6 +45,29 @@ All classes are located in src directory.
 
 .json files outputs will be saved by default in project_root. You can define directory in Constants.php
 
+## Contribution Guidelines
+
+Thank you for your interest in contributing! Please follow these steps:
+
+### 1. Fork the Repository
+- Click the **Fork** button at the top-right of this page to create your own copy of the repository.
+
+### 2. Work on the Code
+- Clone your forked repository to your machine.
+- Work on a code, test it via composer
+
+Use composer commands to check code:
+
+```
+composer install        # install dependencies first if you already done it, omit
+composer cs             # run sniffer, warnings allowed
+composer cs-fix         # auto-fix (phpcbf)
+```
+
+### 3. Create pull request
+- label it
+- add reviewer
+
 ## CI test
 
 Currently we tests:
