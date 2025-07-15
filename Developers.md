@@ -47,8 +47,13 @@ All classes are located in src directory.
 
 ## CI test
 
-Still searching for more functional tests.
-Currently we tests gateways of ewelink API, compatibility with php versions and composer installation test with code style therefore before drafting a PR or making a commit to repo do:
+Currently we tests:
+- gateways of ewelink API,
+- compatibility with php versions,
+-  composer installation test with code style and [phpstan (level 3)](https://phpstan.org/user-guide/rule-levels)
+
+Therefore before drafting a PR or making a commit to repo do:
+(section scripts in See scripts section in [composer.json](https://github.com/PJanisio/ewelinkApiPhp/blob/main/composer.json))
 
 ```
 composer install        # install dependencies first if you already done it, omit
@@ -56,3 +61,4 @@ composer cs             # run sniffer, warnings allowed
 composer cs-fix         # auto-fix (phpcbf)
 ```
 
+All tests are managed by [ci.yml](https://github.com/PJanisio/ewelinkApiPhp/blob/main/.github/workflows/ci.yml).
