@@ -2,7 +2,7 @@
 
 This class is using **gateway** method to authorize. It is a common way to log in to APIs -> get confirmation (as a token) and than you can use methods and function to operate the devices. That is why API needs your **REDIRECT_URL**.
 
-the `gateway ` responsible file is is **gateway.php**. 
+the `gateway` responsible file is **gateway.php**. 
 
 If you configuration data in **Constants.php** is right, you should see only link to log in to ewelink API:
 
