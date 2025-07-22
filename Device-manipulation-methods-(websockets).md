@@ -2,7 +2,7 @@
 
 
 
-_As documentation states:_ websocket is more robust to update the device parameters. From experience I had with the devices I own, it is not completely true. All devices updates without any issues with just http gateway and websocket solution is 10x slower. **But websocket method has its benefits**. It is able to wake up the device and refresh parameters.
+_As documentation states:_ websocket is more robust to update the device parameters. From experience I had with the devices I own, it is not completely true. All devices updates without any issues with just http gateway and websocket solution is slower. **But websocket method has its benefits**. It is able to wake up the device and refresh parameters.
 
 For example:
 
