@@ -15,34 +15,29 @@ Possible API endpoints for standard role:
 
 ## Structure of project
 
-``` rust
-ewelinkApiPhp/
+```lua
+.
 ├── .github/
 │   └── workflows/
-│       └── ci.yml                    # GitHub Actions – PHPUnit | PHPStan | PHPCS
-│
-├── src/                              # Production code (PSR-4)
-│   ├── Constants.php
-│   ├── Devices.php
-│   ├── Home.php
-│   ├── HttpClient.php
-│   ├── Token.php
-│   ├── Utils.php
-│   └── WebSocketClient.php
-│
-├── tests/                            # Test-suite & static-analysis configs
-│   ├── config/
-│   │   ├── phpunit.xml.dist          # PHPUnit config (uses ConstantsTest.php)
-│   │   └── phpstan.neon.dist         # PHPStan config
-│   │
-│   ├── ConstantsTest.php             # Stubbed Constants for test runs
-│   ├── HttpClientGatewayTest.php     # REST gateway reachability tests
-│   └── WebSocketResolveTest.php      # WebSocket URL-builder test
-│
-├── .gitignore
-├── composer.json
-├── README.md
-└── LICENSE
+│       └── ci.yml              # GitHub Actions pipeline: runs PHPUnit & lint on push/PR
+├── src/                        # PSR‑4–autoloaded library code
+│   ├── Config.php              # Loads and validates API credentials & endpoints
+│   ├── HttpClient.php          # Wraps eWeLink REST calls (token management, retries)
+│   ├── Devices.php             # Device service: fetch list, read status, send control commands
+│   ├── WebSocket.php           # WebSocket client for realtime device updates
+│   └── Utils.php               # Shared helper methods (e.g. JSON handling, logging)
+├── tests/                      # PHPUnit tests
+│   ├── ConfigTest.php          # Tests Config loading & error conditions
+│   ├── HttpClientTest.php      # Tests HTTP request/response flows & token refresh
+│   ├── DevicesTest.php         # Tests device‑related methods (list, status, control)
+│   └── WebSocketTest.php       # Tests WebSocket connect/receive logic
+├── .gitattributes              # Git attribute settings (EOL normalization, diff drivers)
+├── .gitignore                  # Local ignores (e.g. vendor/, debug.log, *.cache)
+├── LICENSE                     # MIT license text
+├── README.md                   # Project overview, install & basic usage examples
+├── composer.json               # Package metadata, PSR‑4 autoload rules & dependencies
+├── gateway.php                 # Example “gateway” script showing quick end‑to‑end use
+└── debug.log                   # HTTP debug output (generated when DEBUG=1; git‑ignored)
 ```
 
 All classes are located in src directory.
