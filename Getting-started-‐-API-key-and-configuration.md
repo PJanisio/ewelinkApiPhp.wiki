@@ -49,7 +49,7 @@ Aaaand you are done! :)
 After first successful authorization, library will create a `config.json` file inside a root directory.
 
 > [!IMPORTANT] 
-> Do not forget to secure this file as its storing your credentials!
+> Do not forget to secure `config.json` file as its storing your credentials!
 
 
 ### Common mistakes:
