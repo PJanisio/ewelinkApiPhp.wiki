@@ -1,6 +1,6 @@
 # Intro
 
-Official [docu](https://coolkit-technologies.github.io/eWeLink-API/#/en/PlatformOverview)
+Official [documentation](https://coolkit-technologies.github.io/eWeLink-API/#/en/PlatformOverview)
 
 Possible API endpoints for standard role:
 
@@ -118,3 +118,7 @@ composer cs-fix         # auto-fix (phpcbf)
 ```
 
 All tests are managed by [ci.yml](https://github.com/PJanisio/ewelinkApiPhp/blob/main/.github/workflows/ci.yml).
+
+## Versioning
+
+Versioning methodology inline with [semver](https://semver.org/)
