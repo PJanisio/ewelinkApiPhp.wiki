@@ -13,4 +13,5 @@ Okay, lets go.
 4. [Device manipulations (webAPI)](https://github.com/PJanisio/ewelinkApiPhp/wiki/Device-manipulation-methods-(webAPI))
 5. [Device manipulations (websockets)](https://github.com/PJanisio/ewelinkApiPhp/wiki/Device-manipulation-methods-(websockets))
 6. [Device Monitoring app](https://github.com/PJanisio/ewelinkApiPhp/wiki/Device-Monitoring)
-7. [Developers (tech stuff)](https://github.com/PJanisio/ewelinkApiPhp/wiki/Developers)
+7. [Homes and Rooms](https://github.com/PJanisio/ewelinkApiPhp/wiki/Homes-and-Rooms)
+8. [Developers (tech stuff)](https://github.com/PJanisio/ewelinkApiPhp/wiki/Developers)
