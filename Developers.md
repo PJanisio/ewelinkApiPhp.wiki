@@ -1,4 +1,4 @@
-# For devs
+# Intro
 
 Official [docu](https://coolkit-technologies.github.io/eWeLink-API/#/en/PlatformOverview)
 
