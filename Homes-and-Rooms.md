@@ -26,10 +26,6 @@ Fetches the list of families (homes) from the `/v2/family` endpoint, validates t
     'hasChangedCurrentFamily'=> false
   ]
 
-### `getHomes`
-
-Get a simple list of all homes (families) with their IDs and names:
-
 ```php
 $homes = $homeService->getHomes();
 
