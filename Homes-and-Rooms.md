@@ -26,7 +26,6 @@ Fetches the list of families (homes) from the `/v2/family` endpoint, validates t
     'hasChangedCurrentFamily'=> false
   ]
 
-```php
 $homes = $homeService->getHomes();
 
 foreach ($homes as $home) {
