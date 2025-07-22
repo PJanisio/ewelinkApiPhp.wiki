@@ -47,7 +47,9 @@ ewelinkApiPhp/
 
 All classes are located in src directory.
 
-.json files outputs will be saved by default in project_root. You can define directory in Constants.php
+> [!TIP]
+> .json files outputs as well as `config.json` will be saved by default in project_root. You can define directory in Constants.php.
+
 
 ## Contribution Guidelines
 
