@@ -20,12 +20,6 @@ The `Home` class provides methods for fetching and working with “family” (ho
 Fetches the list of families (homes) from the `/v2/family` endpoint, validates the response, caches it to `family.json`, and returns the data.
 
   ```php
-  [
-    'familyList'             => [ /* array of homes */ ],
-    'currentFamilyId'        => 'abcd1234',
-    'hasChangedCurrentFamily'=> false
-  ]
-
 $homes = $homeService->getHomes();
 
 foreach ($homes as $home) {
