@@ -27,9 +27,8 @@ Possible API endpoints for standard role:
 │   ├── WebSocket.php           # WebSocket client for realtime device updates
 │   └── Utils.php               # Shared helper methods (e.g. JSON handling, logging)
 ├── tests/                      # PHPUnit tests
-│   ├── ConfigTest.php          # Tests Config loading & error conditions
+│   ├── ConstantsTest.php       # Tests Config loading & error conditions
 │   ├── HttpClientTest.php      # Tests HTTP request/response flows & token refresh
-│   ├── DevicesTest.php         # Tests device‑related methods (list, status, control)
 │   └── WebSocketTest.php       # Tests WebSocket connect/receive logic
 ├── .gitattributes              # Git attribute settings (EOL normalization, diff drivers)
 ├── .gitignore                  # Local ignores (e.g. vendor/, debug.log, *.cache)
