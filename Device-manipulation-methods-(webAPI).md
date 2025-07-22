@@ -74,7 +74,7 @@ That is function which will search deeply in the device data structure to find i
 In result it will output raw value. For excample: MAC address ort product name or parameter value.
 
 ```php
-/ Search for a specific parameter in the device data
+// Search for a specific parameter in the device data
 $searchKey = 'your_search_key';
 $deviceId = 'your_device_id';
 $paramValue = $devices->searchDeviceParam($searchKey, $deviceId);
@@ -88,7 +88,7 @@ echo '</pre>';
 This function will not use stored data, but will do the request to API to get most updated parameter of device.
 
 ```php
-/ Get live parameters of a device
+// Get live parameters of a device
 $deviceId = 'your_device_id';
 $param = 'switch'; // or 'switches' for multi-channel
 $liveParam = $devices->getDeviceParamLive($deviceId, $param);
