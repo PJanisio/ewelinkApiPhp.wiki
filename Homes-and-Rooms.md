@@ -37,3 +37,26 @@ foreach ($homes as $home) {
     echo "Home Name: {$home['name']} (ID: {$home['id']})\n";
 }
 ```
+
+### `getRooms`
+
+Fetch and display all rooms for a given family/home ID:
+
+```php
+// Ensure family data is loaded
+$homeService->fetchFamilyData();
+
+// Replace with your target family ID
+$familyId = $homeService->getCurrentFamilyId();
+
+// Get rooms for that family
+$rooms = $homeService->getRooms($familyId);
+
+if (empty($rooms)) {
+    echo "No rooms found for Family ID {$familyId}.\n";
+} else {
+    foreach ($rooms as $room) {
+        echo "Room [{$room['index']}]: {$room['name']} (ID: {$room['id']})\n";
+    }
+}
+```
