@@ -1,12 +1,16 @@
-# Technical stuff goes here
+# For devs
 
-Here you can find my thoughts about the class and possibilities to enhance in the future.
+Official [docu](https://coolkit-technologies.github.io/eWeLink-API/#/en/PlatformOverview)
 
-Additionally there will be some doubts that [docu](https://coolkit-technologies.github.io/eWeLink-API/#/en/PlatformOverview) doesnt tells off and maybe you can verify this :)
+Possible API endpoints for standard role:
 
-## Project statements
+<img width="853" height="690" alt="image" src="https://github.com/user-attachments/assets/7c4bf94f-0272-4bf0-8bad-9c191ac28ff2" />
 
-- main branch when commited used to be operative (Till now I made it :))
+
+## Project statement
+
+- MIT license (use it whatever you like but leave copyrights)
+- main branch when commited used to be operative
 - enable DEBUG = 1; in Constants to log every API requests with output and parameters to **debug.log**
 
 ## Structure of project
