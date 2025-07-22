@@ -47,6 +47,7 @@ When you have all data, fill them into **src/Constants.php**. Remmeber to choose
 
 Aaaand you are done! :)
 After first successful authorization, library will create a `config.json` file inside a root directory.
+
 **Do not forget to secure this file as its storing your credentials!**
 
 
