@@ -45,6 +45,38 @@ All classes are located in src directory.
 > [!TIP]
 > .json files outputs as well as `config.json` will be saved by default in project_root. You can define directory in Constants.php.
 
+## Configuration Options
+
+You can configure the library in three ways, with each layer overriding the previous one:
+
+1. **Constants.php**  
+   Ships with default values for your `APPID`, `APP_SECRET`, `REDIRECT_URL`, `EMAIL`, `PASSWORD`, `REGION`, and debug/log settings. These serve as your “fallback” if nothing else is provided.
+
+2. **config.json**  
+   After a successful first‑time OAuth flow, your access tokens (and any edited defaults) are stored here. On every run, `Config::load()` will merge this file on top of the constants, so you don’t need to re‑authenticate unless you delete or invalidate the file.
+
+3. **Runtime Overrides**  
+   For one‑off or per‑script settings you can bypass both `Constants.php` and `config.json` by passing an associative array into the `HttpClient` constructor (or by calling `Config::setOverrides([...])` directly). These overrides get merged last, so you can point at a different user, region, or log directory without touching any files.
+
+---
+
+### Example in `gateway.php`
+
+```php
+<?php
+use pjanisio\ewelinkapiphp\HttpClient;
+
+// 1) Default (Constants + config.json)
+$http = new HttpClient();
+
+// 2) With runtime overrides
+$overrides = [
+    'EMAIL'  => 'anotheruser@example.com',
+    'REGION' => 'us',
+    // any supported config keys…
+];
+$http = new HttpClient($overrides);
+```
 
 ## Contribution Guidelines
 
