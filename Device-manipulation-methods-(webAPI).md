@@ -2,7 +2,8 @@
 
 Below you can find examples of utilizing class.
 
-* **Hint:** You can use **deviceId** or **device name** which you specyfied f.e: **Switch Kitchen** as an argument when accessing single device.
+> [!TIP]
+> You can use **deviceId** or **device name** which you specyfied f.e: **Switch Kitchen** as an argument when accessing single device.
 
 
 ## getDevicesList
