@@ -16,27 +16,30 @@ Possible API endpoints for standard role:
 ## Structure of project
 
 ```lua
-.
+ewelinkApiPhp/
 ├── .github/
 │   └── workflows/
-│       └── ci.yml              # GitHub Actions pipeline: runs PHPUnit & lint on push/PR
-├── src/                        # PSR‑4–autoloaded library code
-│   ├── Config.php              # Loads and validates API credentials & endpoints
-│   ├── HttpClient.php          # Wraps eWeLink REST calls (token management, retries)
-│   ├── Devices.php             # Device service: fetch list, read status, send control commands
-│   ├── WebSocket.php           # WebSocket client for realtime device updates
-│   └── Utils.php               # Shared helper methods (e.g. JSON handling, logging)
-├── tests/                      # PHPUnit tests
-│   ├── ConstantsTest.php       # Tests Config loading & error conditions
-│   ├── HttpClientTest.php      # Tests HTTP request/response flows & token refresh
-│   └── WebSocketTest.php       # Tests WebSocket connect/receive logic
-├── .gitattributes              # Git attribute settings (EOL normalization, diff drivers)
-├── .gitignore                  # Local ignores (e.g. vendor/, debug.log, *.cache)
-├── LICENSE                     # MIT license text
-├── README.md                   # Project overview, install & basic usage examples
-├── composer.json               # Package metadata, PSR‑4 autoload rules & dependencies
-├── gateway.php                 # Example “gateway” script showing quick end‑to‑end use
-└── debug.log                   # HTTP debug output (generated when DEBUG=1; git‑ignored)
+│       └── ci.yml            # GitHub Actions matrix CI: PHP 7.4‑8.5, Composer install, tests & QA checks
+├── src/
+│   ├── Config.php            # Loads + merges runtime config (config.json ⇆ Constants) and persists updates
+│   ├── Constants.php         # Library defaults (APP IDs, secrets, paths) **and** full CoolKit error‑code lookup
+│   ├── HttpClient.php        # Signs requests, exposes helper factories (Token, Devices, Home)
+│   ├── Token.php             # OAuth flow: get/refresh/validate tokens, persist to `token.json`, security redirects{index=4}
+│   ├── Utils.php             # Shared helpers – nonce/signature generation, config & JSON validation, pretty debug logger, security warnings
+│   ├── Home.php              # Thin façade over **/v2/family** endpoints: caches family/room lists, exposes current family ID
+│   └── Devices.php           # High‑level device API: discovery, live‑status, multi‑channel helpers, search & control wrappers
+├── tests/
+│   ├── ConstantsTest.php     # PHPUnit smoke tests for constant values (autoload‑dev excluded from classmap)
+│   └── config/
+│       ├── phpunit.xml.dist  # PHPUnit bootstrap, coverage & colours settings (run via `composer test`)
+│       └── phpstan.neon.dist # PHPStan rules for static analysis (run via `composer stan`)
+├── gateway.php               # Drop‑in demo gateway: composer‑autoload bootstrap → OAuth login → lists devices live in the browser
+├── README.md                 
+├── composer.json             # Package metadata, PSR‑4 map, QA scripts (`test`, `stan`, `cs`, `cs‑fix`)
+├── LICENSE (MIT)             # MIT license text – do‑what‑you‑want, keep attribution
+├── .gitignore                # Ignores vendor/, debug.log, *.json, IDE files, etc.
+└── .gitattributes            # Normalises line endings & export settings for archives
+
 ```
 
 All classes are located in src directory.
