@@ -71,12 +71,18 @@ use pjanisio\ewelinkapiphp\HttpClient;
 // 1) Default (Constants + config.json)
 $http = new HttpClient();
 
-// 2) With runtime overrides
-$overrides = [
-    'EMAIL'  => 'anotheruser@example.com',
-    'REGION' => 'us',
-    // any supported config keys…
-];
+//To use runtime overrides (for example, different credentials for this run only):
+ 
+     $overrides = [
+    'APPID'        => 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
+    'APP_SECRET'   => 'yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy',
+    'REDIRECT_URL' => 'https://yourdomain.com/ewelinkApiPhp/gateway.php', 
+    'EMAIL'        => 'you@domain.com',
+    'PASSWORD'     => 'xxxx', 
+    'REGION'       => 'eu'
+       ];
+ 
+
 $http = new HttpClient($overrides);
 ```
 
