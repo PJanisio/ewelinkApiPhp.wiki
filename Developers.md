@@ -60,7 +60,7 @@ You can configure the library in three ways, with each layer overriding the prev
 > [!TIP]
 > Only used when SAVE_CONFIG_JSON === true (default).
 
-After a successful first‑time OAuth flow, your access tokens (and any edited defaults) are stored here. On every run, `Config::load()` will merge this file on top of the constants, so you don’t need to re‑authenticate unless you delete or invalidate the file.
+After a successful first‑time OAuth flow, your access tokens (and any edited defaults) are stored in config.json. On every run, `Config::load()` will merge this file on top of the constants, so you don’t need to re‑authenticate unless you delete or invalidate the file.
 
 3. **Runtime Overrides** (best for mutli-site / multi-users)
 
