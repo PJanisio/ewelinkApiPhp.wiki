@@ -17,7 +17,8 @@ When it`s approved you can login again and copy:
 
 ### Configuration
 
-When you have all data, fill them into **src/Constants.php**. Remmeber to choose your region (the same as in the ewelink app):
+When you have all data, fill them into **src/Constants.php**:
+If you want library to be fully multi-site take a look at the [Override Method](https://github.com/PJanisio/ewelinkApiPhp/wiki/Developers#configuration-options).
 
 ```php
  // Your eWeLink application ID, obtained from the eWeLink developer platform
