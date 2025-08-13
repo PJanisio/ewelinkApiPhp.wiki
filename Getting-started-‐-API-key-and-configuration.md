@@ -21,27 +21,36 @@ When you have all data, fill them into **src/Constants.php**. Remmeber to choose
 
 ```php
  // Your eWeLink application ID, obtained from the eWeLink developer platform
-    const APPID = 'your_app_id';
-    
+    public const APPID = 'your_app_id';
+
     // Your eWeLink application secret, obtained from the eWeLink developer platform
-    const APP_SECRET = 'your_app_secret';
-    
+    public const APP_SECRET = 'your_app_secret';
+
     // The URL to which eWeLink will redirect after OAuth authentication
-    const REDIRECT_URL = 'your_redirect_url';
-    
+    public const REDIRECT_URL = 'your_redirect_url';
+
     // Your eWeLink account email
-    const EMAIL = 'your_email';
-    
+    public const EMAIL = 'your_email';
+
     // Your eWeLink account password
-    const PASSWORD = 'your_password';
-    
+    public const PASSWORD = 'your_password';
+
     // The region in which your eWeLink account is registered
     // Supported regions:
     // Mainland China: 'cn'
     // Americas: 'us'
     // Europe: 'eu'
     // Asia: 'as'
-    const REGION = 'your_region';
+    public const REGION = 'your_region';
+
+    // Enable or disable debug logging
+    public const DEBUG = 0; // Change to 1 to enable debug logging
+
+    // Path for JSON logs directory
+    public const JSON_LOG_DIR = __DIR__ . '/..';
+
+    // Enable or disable saving the config.json file
+    public const SAVE_CONFIG_JSON = true;
 
 ```
 
