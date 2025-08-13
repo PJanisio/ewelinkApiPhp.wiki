@@ -22,7 +22,7 @@ ewelinkApiPhp/
 │       └── ci.yml            # GitHub Actions matrix CI: PHP 7.4‑8.5, Composer install, tests & QA checks
 ├── src/
 │   ├── Config.php            # Loads + merges runtime config (config.json ⇆ Constants) and persists updates
-│   ├── Constants.php         # Library defaults (APP IDs, secrets, paths) **and** full CoolKit error‑code lookup
+│   ├── Constants.php         # (APP IDs, secrets, SAVE_CONFIG_JSON, JSON_LOG_DIR, DEBUG, error codes)
 │   ├── HttpClient.php        # Signs requests, exposes helper factories (Token, Devices, Home)
 │   ├── Token.php             # OAuth flow: get/refresh/validate tokens, persist to `token.json`, security redirects{index=4}
 │   ├── Utils.php             # Shared helpers – nonce/signature generation, config & JSON validation, pretty debug logger, security warnings
@@ -45,20 +45,26 @@ ewelinkApiPhp/
 All classes are located in src directory.
 
 > [!TIP]
-> .json files outputs as well as `config.json` will be saved by default in project_root. You can define directory in Constants.php.
+> .json files outputs will be saved by default in project_root. You can define directory in Constants.php.
 
 ## Configuration Options
 
 You can configure the library in three ways, with each layer overriding the previous one:
 
-1. **Constants.php**  
-   Ships with default values for your `APPID`, `APP_SECRET`, `REDIRECT_URL`, `EMAIL`, `PASSWORD`, `REGION`, and debug/log settings. These serve as your “fallback” if nothing else is provided.
+1. **Constants.php**
 
-2. **config.json**  
-   After a successful first‑time OAuth flow, your access tokens (and any edited defaults) are stored here. On every run, `Config::load()` will merge this file on top of the constants, so you don’t need to re‑authenticate unless you delete or invalidate the file.
+   Ships with default values for your `APPID`, `APP_SECRET`, `REDIRECT_URL`, `EMAIL`, `PASSWORD`, `REGION`, `SAVE_CONFIG_JSON` and debug/log settings. These serve as your “fallback” if nothing else is provided.
 
-3. **Runtime Overrides**  
-   For one‑off or per‑script settings you can bypass both `Constants.php` and `config.json` by passing an associative array into the `HttpClient` constructor (or by calling `Config::setOverrides([...])` directly). These overrides get merged last, so you can point at a different user, region, or log directory without touching any files.
+2. **Config.json** 
+
+> [!TIP]
+> Only used when SAVE_CONFIG_JSON === true (default).
+
+After a successful first‑time OAuth flow, your access tokens (and any edited defaults) are stored here. On every run, `Config::load()` will merge this file on top of the constants, so you don’t need to re‑authenticate unless you delete or invalidate the file.
+
+3. **Runtime Overrides** (best for mutli-site / multi-users)
+
+   You can bypass both `Constants.php` and `config.json` by passing an associative array into the `HttpClient` constructor (or by calling `Config::setOverrides([...])` directly). These overrides get merged last, so you can point at a different user, region, or log directory without touching any files.
 
 ---
 
@@ -74,15 +80,15 @@ $http = new HttpClient();
 //To use runtime overrides (for example, different credentials for this run only):
  
      $overrides = [
-    'APPID'        => 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
-    'APP_SECRET'   => 'yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy',
-    'REDIRECT_URL' => 'https://yourdomain.com/ewelinkApiPhp/gateway.php', 
+    'APPID'        => 'your_app_id',
+    'APP_SECRET'   => 'your_app_secret',
+    'REDIRECT_URL' => 'https://yourdomain.com/ewelinkApiPhp/gateway.php',
     'EMAIL'        => 'you@domain.com',
-    'PASSWORD'     => 'xxxx', 
-    'REGION'       => 'eu'
-       ];
- 
-
+    'PASSWORD'     => 'your_password',
+    'REGION'       => 'eu',
+    'JSON_LOG_DIR' => __DIR__ . '/json_logs', // must be writable
+    'DEBUG'        => 0,
+];
 $http = new HttpClient($overrides);
 ```
 
