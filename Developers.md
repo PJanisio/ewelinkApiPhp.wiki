@@ -102,13 +102,13 @@ use pjanisio\ewelinkapiphp\HttpClient;
  *    - Constants + (if enabled) JSON_LOG_DIR/config.json
  *    - SAVE_CONFIG_JSON=true (default) → read/write config.json
  */
-$http = new HttpClient();
 
 /**
  * B) Disable config.json completely
  *    - Set SAVE_CONFIG_JSON=false in Constants.php
  *    - Library ignores config.json even if present and will not write it
  */
+
 $http = new HttpClient();
 
 /**
